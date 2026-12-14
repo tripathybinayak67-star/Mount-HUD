@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "dev.mounthud.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AbstractBoatMixin",
+		"CameraMixin",
+		"EntityMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

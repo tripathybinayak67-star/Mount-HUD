@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "mounthud",
+	"version": "${version}",
+	"name": "MountHUD",
+	"description": "Smart HUD for horses, boats, Happy Ghasts, and Elytra. Inspect horse speed and jump stats before taming, track Elytra durability beside your crosshair with a 10% warning beep, and look around freely while riding.",
+	"authors": [
+		"MountHUD"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/mounthud",
+		"sources": "https://github.com/mounthud/mounthud"
+	},
+	"license": "MIT",
+	"icon": "assets/mounthud/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.mounthud.MountHud"
+		]
+	},
+	"mixins": [
+		"mounthud.mixins.json"
+	],
+	"depends": {
+		"fabricloader": "*",
+		"minecraft": ">=26.1 <26.5",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
